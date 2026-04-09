@@ -1,0 +1,111 @@
+body {
+    font-family: 'Perpetua', 'Georgia', serif;
+    background-color: #0d0d0d;
+    background-image: radial-gradient(circle, #1a1a1a 0%, #050505 100%);
+    color: #d1d1d1;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    background: linear-gradient(to bottom, #4a0404 0%, #000000 100%);
+    color: #ff3333;
+    width: 100%;
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 3px solid #bc985e;
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px rgba(255, 51, 51, 0.7);
+}
+
+header p {
+    color: #bc985e;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.container {
+    max-width: 900px;
+    width: 90%;
+    background: rgba(20, 20, 20, 0.9);
+    padding: 30px;
+    border-radius: 4px;
+    border: 1px solid #333;
+    box-shadow: 0 0 30px rgba(0,0,0,1);
+    position: relative;
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    top: 10px; left: 10px; right: 10px; bottom: 10px;
+    border: 1px solid #bc985e33;
+    pointer-events: none;
+}
+
+.section {
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+}
+
+h2 {
+    color: #bc985e;
+    font-size: 1.8rem;
+    border-bottom: 1px solid #4a0404;
+    display: block;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+video, iframe, img {
+    max-width: 100%;
+    border: 2px solid #333;
+    border-radius: 2px;
+    display: block;
+    margin: 15px auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+img {
+    cursor: pointer;
+    transition: all 0.4s ease;
+    filter: sepia(30%) contrast(1.1);
+}
+
+img:hover {
+    transform: scale(1.03);
+    filter: sepia(0%) contrast(1.2);
+    border-color: #ff3333;
+}
+
+audio {
+    width: 100%;
+    filter: invert(100%) hue-rotate(180deg) brightness(1.5);
+    margin-top: 15px;
+}
+
+#Vidio-yt {
+    transition: 0.3s;
+    padding: 10px;
+    background: #111;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#Vidio-yt:hover {
+    background: #1a0202;
+}
